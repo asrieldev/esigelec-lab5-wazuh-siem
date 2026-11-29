@@ -2,16 +2,16 @@
 
 The following screenshots were taken during the live lab on 29 Nov 2026. Images have been organized using scenario-based naming. **Missing images should not be misrepresented as captured**; create the additional requested views from the original VM where possible.
 
-| File / prefix | Expected proof |
+| Linked capture | Evidence in this group |
 |---|---|
-| `S00_*` | Working Wazuh dashboard, syslog-ng collection, initial custom-rule integration |
-| `S01_*` | SSH invalid user rule 5710 and brute-force rule 5712 |
-| `S02_*` | Unauthorized sudo and Wazuh rule 5405 |
-| `S03_*` | Apache logs, SQL request log, SQL detection rule 31103 |
-| `S04_*` | Path traversal detailed event, rule 31104 |
-| `S05_*` | Active FIM baseline, file modified rule 550, three-event dashboard |
-| `S06_*` | Delivered Gmail alert for a real rule-550 event (email redacted) |
-| `S07_*` | The four custom visualizations and combined dashboard |
+| [Custom rule 100500](../evidence/S00_03_Integration_Rule_100500.png) | Working Wazuh dashboard, syslog-ng collection, initial custom-rule integration |
+| [SSH correlation alert](../evidence/S01_02_SSH_Brute_Force_Rule_5712.png) | SSH invalid user rule 5710 and brute-force rule 5712 |
+| [Denied sudo event](../evidence/S02_04_Unauthorized_Sudo_Terminal_5405.png) | Unauthorized sudo and Wazuh rule 5405 |
+| [SQL injection alert](../evidence/S03_09_SQL_Injection_Dashboard.png) | Apache logs, SQL request log, SQL detection rule 31103 |
+| [Path traversal event details](../evidence/S04_06_Path_Traversal_Details.png) | Path traversal detailed event, rule 31104 |
+| [Three FIM rules](../evidence/S05_12_Complete_FIM_Dashboard.png) | Active FIM baseline, file modified rule 550, three-event dashboard |
+| [Redacted notification](../evidence/S06_05_Automated_Security_Notification_REDACTED.png) | Delivered Gmail alert for a real rule-550 event (email redacted) |
+| [Partial dashboard](../evidence/S07_05_Custom_Security_Dashboard_PARTIAL.png) | The four custom visualizations and combined dashboard |
 
 ## Requested supplementary screenshots (not yet provided in the conversation)
 

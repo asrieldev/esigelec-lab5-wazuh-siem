@@ -34,7 +34,7 @@ flowchart TD
 
 **Important architecture deviation:** The lab handout explicitly names **Elasticsearch and Kibana**. This implementation actually uses **Wazuh Indexer and Wazuh Dashboard**, not an Elasticsearch/Kibana deployment. The substituted capabilities are analogous but **do not satisfy an exact-product requirement** unless the instructor accepts the substitution. See [Architecture & compliance](docs/ARCHITECTURE.md).
 
-## Verified test scenarios
+## Detections recorded in the lab
 
 | # | Controlled scenario | Source log / monitor | Observed Wazuh rule | Observation |
 |---|---|---|---|---|
@@ -44,18 +44,20 @@ flowchart TD
 | 4 | URL containing `../../etc/passwd` | Apache via syslog-ng | `31104` (level 6) | Suspicious path traversal detected; HTTP 404 |
 | 5 | Controlled protected-file modification, addition, deletion | Wazuh FIM | `550`, `554`, `553` | All three observed in dashboard |
 
-**Additional verification:** The custom test rule `100500` confirmed syslog-ng → Wazuh → Indexer → Dashboard ingestion. Gmail SMTP integration produced a **real automatically delivered** message for rule `550` with timestamp, file path, severity and checksums. See [Evidence index](docs/EVIDENCE_INDEX.md).
+The [custom rule 100500 event](evidence/S00_03_Integration_Rule_100500.png) shows a syslog-ng test message in Wazuh Threat Hunting. The [redacted Gmail notification](evidence/S06_05_Automated_Security_Notification_REDACTED.png) shows a delivered rule `550` alert with its timestamp, file path, severity and checksums.
 
 > The final dashboard snapshot showed **9 matching alert records** during its selected time window. This number is not the number of unique attacks and changes as the time filter changes. There were duplicate sudo event records from `journald` and `/var/log/auth.log`.
 
 ## Getting started
+
+The [documentation directory](docs/) contains the installation, detection, dashboard and notification guides.
 
 1. Read [Installation](docs/INSTALLATION.md) and [Architecture](docs/ARCHITECTURE.md).
 2. Apply the sanitized templates from [`configs/`](configs/) and [`rules/`](rules/) to a **lab VM**. Do not copy entire system configuration files blindly.
 3. Follow the [Scenario test procedures](docs/SCENARIOS.md) to reproduce all five cases.
 4. View alerts and rebuild the charts using [Dashboard guide](docs/DASHBOARD.md).
 5. Set up optional automated Gmail delivery following [Notifications](docs/NOTIFICATIONS.md).
-6. Locate screenshots and observed test results via [Evidence index](docs/EVIDENCE_INDEX.md).
+6. Browse the [lab screenshots](evidence/) or find a detection in the [evidence index](docs/EVIDENCE_INDEX.md).
 7. Discuss limitations in [Analysis](docs/ANALYSIS.md) and [Report outline](docs/REPORT_OUTLINE.md).
 
 ## Repository structure
@@ -82,7 +84,7 @@ flowchart TD
 │   ├── ANALYSIS.md
 │   ├── REPORT_OUTLINE.md
 │   └── PUBLISH_TO_GITHUB.md
-└── evidence/                    # Annotated, sanitized screenshots
+└── evidence/                    # Lab screenshots and redacted Gmail notification
 ```
 
 ## Information security

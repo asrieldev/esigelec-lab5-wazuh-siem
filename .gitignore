@@ -1,0 +1,9 @@
+# Local Wazuh and Gmail credentials
+gmail.json
+wazuh-install-files/
+wazuh-install-files.tar
+wazuh-passwords.txt
+*.key
+*.pem
+*.p12
+*.pfx

@@ -19,14 +19,14 @@ From **Explore → Dashboards**, create `ESIGELEC LAB 5 — Network Security Mon
 
 ## Observed dashboard results
 
-On 29 Nov 2026 the full dashboard screenshot showed **9 alert records**, across seven rule categories. The rule distribution at that point was 2 modification, 2 unauthorized sudo, 1 each SQL injection, path traversal, SSH brute force, file addition and file deletion. Different relative windows yielded 8 or 9 — preserve the time window when reporting values.
+On 29 Nov 2026 the partial dashboard screenshot showed **9 alert records**, across seven rule categories. The rule distribution at that point was 2 modification, 2 unauthorized sudo, 1 each SQL injection, path traversal, SSH brute force, file addition and file deletion. Different relative windows yielded 8 or 9 — preserve the time window when reporting values.
 
 ## Screenshots
 
-- `S07_01_Attack_Distribution.png`: Horizontal terms chart.
-- `S07_02_Severity_Distribution.png`: Four severity levels in a donut chart.
-- `S07_03_Intrusion_Timeline.png`: Date Histogram time series.
-- `S07_04_Total_Alerts.png`: Count metric; ensure time range includes all events.
-- `S07_05_Custom_Security_Dashboard.png`: Four-panel dashboard. Current uploaded screenshot partially cuts off top panels; replace it with an uncut, full-page capture for final submission.
+- [Attack distribution](../evidence/S07_01_Attack_Distribution.png): Horizontal terms chart.
+- [Severity distribution](../evidence/S07_02_Severity_Distribution.png): Four severity levels in a donut chart.
+- [Intrusion timeline](../evidence/S07_03_Intrusion_Timeline.png): Date Histogram time series.
+- [Total alerts before the final capture](../evidence/S07_04_Total_Alerts_PreFinal.png): Count metric; ensure time range includes all events.
+- [Combined security dashboard](../evidence/S07_05_Custom_Security_Dashboard_PARTIAL.png): Four-panel dashboard. Current uploaded screenshot partially cuts off top panels; replace it with an uncut, full-page capture for final submission.
 
 **Limitation:** Dashboard chart counts are **not deduplicated**. Events arriving via both `journald` and `/var/log/auth.log` can count twice.
