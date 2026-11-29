@@ -1,0 +1,7 @@
+<!-- ESIGELEC Lab 5 initial end-to-end log ingestion test -->
+<group name="lab5,syslog,">
+  <rule id="100500" level="7">
+    <match>LAB5_TEST_EVENT</match>
+    <description>Lab 5: syslog-ng to Wazuh integration test</description>
+  </rule>
+</group>
