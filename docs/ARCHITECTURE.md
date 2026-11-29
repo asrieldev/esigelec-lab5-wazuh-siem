@@ -13,24 +13,24 @@
 
 ```mermaid
 flowchart LR
- subgraph LabVM[Ubuntu 22.04.5 LTS - VMware]
- SSH[OpenSSH + sudo] --> AUTH[auth.log]
- WEB[Apache] --> ACCESS[access.log]
- ACCESS --> SYS[syslog-ng]
- SYS --> WEBLOG[lab5/apache_access.log]
- LOCAL[logger TCP 5514] --> SYS
- SYS --> TEST[lab5/security.log]
- AUTH --> M[Wazuh Manager]
+ subgraph LabVM["Ubuntu 22.04.5 LTS - VMware"]
+ SSH["OpenSSH + sudo"] --> AUTH["auth.log"]
+ WEB["Apache"] --> ACCESS["access.log"]
+ ACCESS --> SYS["syslog-ng"]
+ SYS --> WEBLOG["lab5/apache_access.log"]
+ LOCAL["logger TCP 5514"] --> SYS
+ SYS --> TEST["lab5/security.log"]
+ AUTH --> M["Wazuh Manager"]
  WEBLOG --> M
  TEST --> M
- FIM[Wazuh FIM] --> M
- M --> F[Filebeat]
- F --> IDX[Wazuh Indexer]
- IDX --> DASH[Wazuh Dashboard]
- M --> INT[Integratord: custom-gmail]
+ FIM["Wazuh FIM"] --> M
+ M --> F["Filebeat"]
+ F --> IDX["Wazuh Indexer"]
+ IDX --> DASH["Wazuh Dashboard"]
+ M --> INT["Integratord: custom-gmail"]
  end
- INT --> SMTP[Gmail SMTP TLS]
- SMTP --> INBOX[Security email inbox]
+ INT --> SMTP["Gmail SMTP TLS"]
+ SMTP --> INBOX["Security email inbox"]
 ```
 
 ## Lab rubric gap: Elasticsearch and Kibana

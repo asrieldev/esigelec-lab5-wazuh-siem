@@ -14,22 +14,22 @@ Collect relevant operating-system and web security logs, detect suspicious activ
 
 ```mermaid
 flowchart TD
-  A[SSH and sudo activity] --> B[Authentication log /var/log/auth.log]
-  C[Local HTTP test requests] --> D[Apache access.log]
-  D --> E[syslog-ng file collector]
-  E --> F[/var/log/lab5/apache_access.log]
-  G[Controlled local test events] --> H[syslog-ng TCP 127.0.0.1:5514]
-  H --> I[/var/log/lab5/security.log]
-  B --> J[Wazuh Manager: logcollector + analysis]
+  A["SSH and sudo activity"] --> B["Authentication log /var/log/auth.log"]
+  C["Local HTTP test requests"] --> D["Apache access.log"]
+  D --> E["syslog-ng file collector"]
+  E --> F["/var/log/lab5/apache_access.log"]
+  G["Controlled local test events"] --> H["syslog-ng TCP 127.0.0.1:5514"]
+  H --> I["/var/log/lab5/security.log"]
+  B --> J["Wazuh Manager: logcollector + analysis"]
   F --> J
   I --> J
-  K[Wazuh FIM: /opt/lab5/fim] --> J
-  J --> L[alerts.json + Filebeat]
-  L --> M[Wazuh Indexer]
-  M --> N[Wazuh Dashboard / Threat Hunting]
-  J --> O[Wazuh Integratord: custom-gmail]
-  O --> P[Gmail SMTP over TLS]
-  P --> Q[Administrator inbox]
+  K["Wazuh FIM: /opt/lab5/fim"] --> J
+  J --> L["alerts.json + Filebeat"]
+  L --> M["Wazuh Indexer"]
+  M --> N["Wazuh Dashboard / Threat Hunting"]
+  J --> O["Wazuh Integratord: custom-gmail"]
+  O --> P["Gmail SMTP over TLS"]
+  P --> Q["Administrator inbox"]
 ```
 
 **Important architecture deviation:** The lab handout explicitly names **Elasticsearch and Kibana**. This implementation actually uses **Wazuh Indexer and Wazuh Dashboard**, not an Elasticsearch/Kibana deployment. The substituted capabilities are analogous but **do not satisfy an exact-product requirement** unless the instructor accepts the substitution. See [Architecture & compliance](docs/ARCHITECTURE.md).
