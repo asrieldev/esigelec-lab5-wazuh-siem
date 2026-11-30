@@ -39,7 +39,7 @@ In a compatible Kibana instance with the historical index available, open **Stac
 
 ## Rebuilding from the original chart
 
-The [data-view backup](exports/original-data-view.ndjson) precedes the first dashboard save. The [one-panel backup](exports/one-panel-baseline.ndjson) preserves the original chart. The final dashboard rendered six panels on the VM. The included NDJSON files are baseline backups.
+The [data-view backup](exports/original-data-view.ndjson) precedes the first dashboard save. The [one-panel backup](exports/one-panel-baseline.ndjson) preserves the original chart. The final dashboard rendered six panels on the VM. The [final dashboard export](exports/final-dashboard.ndjson) contains all six panels, the saved search and the data view. Kibana reported zero missing references.
 
 On the original Kibana 8.19.26 VM, generate the two reviewable Console requests with the Node runtime bundled with Kibana:
 

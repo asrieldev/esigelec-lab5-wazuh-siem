@@ -89,6 +89,8 @@ Python selected the seven rule IDs from the active alert file and the compressed
 
 **ESIGELEC Lab 5 — Security Monitoring and Anomaly Detection** stores an absolute time range covering both calendar days in Europe/Paris.
 
+[Download the six-panel Kibana saved-object export](lab5/elastic-kibana/exports/final-dashboard.ndjson). It includes the data view and Discover evidence table.
+
 ![Six-panel Kibana dashboard from report figure 50](evidence/S08_42_Final_Security_Dashboard.png)
 
 | Panel | Reading |
