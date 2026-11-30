@@ -33,9 +33,9 @@ flowchart LR
  SMTP --> INBOX["Security email inbox"]
 ```
 
-## Lab rubric gap: Elasticsearch and Kibana
+## Elasticsearch and Kibana historical analysis
 
-The assignment lists **Elasticsearch and Kibana** specifically. The successful implementation used **Wazuh Indexer (OpenSearch-family) and Wazuh Dashboard**. The report must use these actual component names; it must **not** pretend to have installed Elasticsearch or Kibana. The instructor should confirm whether the replacement satisfies that rubric line. If an exact Elastic Stack build is mandatory, that remains separate work.
+The Ubuntu VM runs Elasticsearch and Kibana 8.19.26 alongside the live Wazuh stack. The separate Elastic index holds a historical import for the lab report. The original Filebeat destination remains Wazuh Indexer. See the [Elastic dashboard guide](../lab5/elastic-kibana/README.md) for the time window, backup and verification procedure.
 
 ## Security boundaries
 

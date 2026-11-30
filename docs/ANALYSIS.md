@@ -11,7 +11,7 @@
 
 ## Major limitations
 
-- The deployment substituted Wazuh Indexer/Dashboard for the handout's Elasticsearch/Kibana. Exact-tool rubric compliance needs instructor confirmation.
+- Elasticsearch and Kibana hold the ten-record historical import. Continuous forwarding into Elasticsearch remains unverified.
 - All test traffic was local (`127.0.0.1`); this was not a distributed network test or a proof of prevention.
 - `rule 31103` and `rule 31104` show request pattern matches, not a successful SQL injection or path traversal exploit.
 - The default Apache welcome page was used, not a vulnerable application.
@@ -29,8 +29,8 @@
 - Add a non-vulnerable app and log events from realistic application error handling, avoiding unsafe live targets.
 - Protect Gmail credentials with proper secret management and implement a robust notification queue, throttling and retry.
 - Use snapshots, automated config validation, regression tests and alert-rule unit tests.
-- Agree on exact Elasticsearch/Kibana compliance with the instructor.
+- Verify incremental Elasticsearch forwarding with a new benign event.
 
 ## Conclusion
 
-The demonstrated laboratory achieved functional collection, detection, search, visualization and one real automated email-notification test across five controlled intrusion scenarios. It does not claim successful exploitation, intrusion prevention, production readiness, or exact Elastic Stack deployment.
+The demonstrated laboratory achieved functional collection, detection, search, visualization and one real automated email-notification test across five controlled intrusion scenarios. It does not claim successful exploitation, intrusion prevention, production readiness, or production-scale Elastic Stack performance.

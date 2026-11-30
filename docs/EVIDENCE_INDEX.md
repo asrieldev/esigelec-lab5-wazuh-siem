@@ -27,3 +27,11 @@ Each figure should have: identifier, short descriptive title, what the commands/
 ## Personal-data minimization
 
 The Gmail sender address in the captured mail screenshot has been masked. The local browser IP `192.168.210.129` and machine name `ubuntu-virtual-machine` remain visible in some local VM captures. Review all images for any private usernames, tokens, passwords or identifiable information before making a public repository.
+
+## Historical Elastic analysis
+
+- [Elasticsearch service active](../evidence/Elasticsearch_Service.png)
+- [Kibana package installation](../evidence/Kibana_Installation.png)
+- [Discover histogram](../evidence/Kibana_Discover.png)
+- [Six-panel dashboard](../evidence/S08_42_Final_Security_Dashboard.png)
+- [Combined service health](../evidence/S08_48_Stack_Health.png)

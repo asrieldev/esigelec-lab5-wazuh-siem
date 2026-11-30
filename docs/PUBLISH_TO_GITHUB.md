@@ -32,6 +32,6 @@ Create a private empty repository, then use **Add file → Upload files**. Web u
 - [ ] Gmail screenshot sender address has been redacted.
 - [ ] Review all screenshots for private details before changing repository visibility.
 - [ ] Distinguish observed from expected results in the report.
-- [ ] Instructor approval for Wazuh Indexer/Dashboard substitution if exact ELK is required.
+- [ ] Check the historical Elastic results against the saved time range.
 
 If a password has accidentally been committed, revoke it immediately. Deleting a file in a newer commit is not enough to purge secret material from Git history.

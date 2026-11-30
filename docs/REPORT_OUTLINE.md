@@ -4,7 +4,7 @@ Suggested title: **Anomaly Detection and Security Log Management with Wazuh and 
 
 1. **Cover and abstract:** Course, author, date, one-paragraph aims and verified outcomes.
 2. **Introduction:** SIEM/IDS objective, security problem and scope restrictions.
-3. **Requirements and architecture:** Lab rubric mapping, topology diagram, actual Wazuh component choices and explicit Elastic Stack substitution.
+3. **Requirements and architecture:** Lab rubric mapping, topology diagram, actual Wazuh component choices and the separate Elastic historical import.
 4. **Methodology:** VMware VM resources, OS version, Wazuh/syslog-ng/Apache versions, deployment decisions, test constraints, logging/detection pipeline.
 5. **Deployment and integration:** Install Wazuh; collect syslog-ng / Apache / SSH; localfile decoder; FIM; custom `100500` pipeline test; screenshots with explanation.
 6. **Five scenarios:** For each: attack hypothesis, expected indicators, procedure, raw evidence, detector/rule, result and interpretation, limitations.
